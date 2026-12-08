@@ -1,28 +1,19 @@
-# Abdulrahman Nader — Personal Introduction Page
+# My first website
 
-A simple static personal introduction page for Abdulrahman Nader. The page presents a welcome message and a short, self-written introduction describing him as a frontend development learner who has completed HTML and CSS courses and is developing his JavaScript skills.
+My first personal page, written while I was learning HTML and CSS.
 
-## Confirmed features
+## What it does
 
-- Header displaying the name “Abdulrahman Nader” and a row of navigation labels.
-- Welcome heading, personal introduction, and a “Call Me” link.
-- Full-page dark presentation with a bundled background image and overlay.
-- Responsive CSS layouts for tablet, mobile, small-phone, and short landscape screens.
-- Hover styling for the background and navigation links.
+- A full-screen dark page with a background photo and an overlay.
+- A header with my name and a row of navigation labels.
+- A short introduction about where I am with frontend development.
+- An Email Me button that opens a new message to me.
+- Layout rules for tablet, phone, small phone and short landscape screens, and hover styling on the background and the links.
 
-## Technologies
+## Built with
 
-- HTML (`index.htm`)
-- CSS (`css/style.css`), including responsive media queries
-- A local JPEG background image (`image/bf9d3434da36abf02360c26bc556e97a.jpg`)
-- Ubuntu typeface imported from Google Fonts, with a sans-serif fallback
+HTML and CSS. `js/script.js` is in the repo but empty.
 
-The repository also contains `js/script.js`, which is currently empty. No JavaScript behavior or external libraries are implemented in the inspected files.
+## How to run it
 
-## Running locally
-
-No build configuration, package manifest, or server setup is present. Since the page uses plain HTML and relative local asset paths, open `index.htm` in a web browser to view it. An internet connection is needed to load the imported Google Font; the declared sans-serif fallback remains available otherwise.
-
-## Notes
-
-The navigation anchors have empty destinations, and the “Call Me” anchor appears misconfigured; review and update it before using it as a contact link.
+Open `index.htm` in a browser.
